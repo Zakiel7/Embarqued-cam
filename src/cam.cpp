@@ -52,9 +52,9 @@ void setup() {
   config.pin_sccb_scl = SIOC_GPIO_NUM;
   config.pin_pwdn = PWDN_GPIO_NUM;
   config.pin_reset = RESET_GPIO_NUM;
-  config.xclk_freq_hz = 20000000;
+  config.xclk_freq_hz = 24000000;   // au lieu de 20000000
   config.pixel_format = PIXFORMAT_JPEG;
-  config.frame_size   = FRAMESIZE_SXGA;   // 1280x720. Autres : SXGA, UXGA, FHD (1920x1080, si OV3660/OV5640)
+  config.frame_size   = FRAMESIZE_FHD;   // 1280x720. Autres : SXGA, UXGA, FHD (1920x1080, si OV3660/OV5640)
   config.jpeg_quality = 20;
   config.fb_count     = 2;
   config.fb_location  = CAMERA_FB_IN_PSRAM;
